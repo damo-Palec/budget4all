@@ -235,6 +235,98 @@ body{background:#1a1a1a;color:#e8e8e8;font-family:sans-serif;font-size:14px;min-
 .pt-act-btn.del{color:#e05a3a;border-color:#5a2a2a}
 .pt-act-btn.del:hover{background:#3d1a1a}
 .pt-empty{padding:40px;text-align:center;color:#555;font-size:13px}
+.settings-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.settings-card{background:#1e1e1e;border:0.5px solid #2e2e2e;border-radius:10px;padding:16px}
+.settings-card.full{grid-column:1/-1}
+.settings-card.danger-card{border-color:#5a2a2a;background:#211818}
+.settings-card-title{font-size:13px;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:7px}
+.settings-card-desc{font-size:11.5px;color:#777;margin-bottom:12px;line-height:1.5}
+.settings-btn-row{display:flex;gap:8px;flex-wrap:wrap}
+.settings-action-btn{border:0.5px solid #444;background:#2a2a2a;color:#e8e8e8;padding:9px 14px;border-radius:8px;cursor:pointer;font-size:12px;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.settings-action-btn:hover{background:#333}
+.blue-action{background:#3060b022;border-color:#3060b055;color:#4e9fe8}
+.blue-action:hover{background:#3060b033}
+.green-action{background:#1db37e22;border-color:#1db37e44;color:#1db37e}
+.green-action:hover{background:#1db37e33}
+.danger-action{background:#3d1a1a;border-color:#5a2a2a;color:#e05a3a;width:100%;justify-content:center}
+.danger-action:hover{background:#4d2020}
+.file-input-label{display:inline-flex;align-items:stretch;border:0.5px solid #3a3a3a;border-radius:8px;overflow:hidden;cursor:pointer;max-width:100%}
+.file-btn{background:#2e2e2e;color:#e8e8e8;padding:9px 14px;font-size:12px;white-space:nowrap;display:flex;align-items:center}
+.file-btn:hover{background:#383838}
+.file-name{padding:9px 12px;font-size:12px;color:#888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;min-width:120px}
+.theme-toggle-row{display:flex;align-items:center;gap:12px}
+.theme-switch{width:46px;height:26px;border-radius:13px;background:#555;border:none;cursor:pointer;position:relative;padding:0;transition:background .2s;flex-shrink:0}
+.theme-switch.on{background:#3060b0}
+.theme-knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .2s}
+.theme-switch.on .theme-knob{left:23px}
+#themeLabel{font-size:12.5px;color:#bbb}
+.help-modal{width:700px;max-width:94vw;max-height:84vh;overflow-y:auto}
+.help-intro{font-size:12.5px;color:#aaa;line-height:1.65;margin-bottom:6px}
+.help-h2{font-size:14px;font-weight:600;margin:18px 0 8px;color:#4e9fe8;display:flex;align-items:center;gap:7px;padding-bottom:5px;border-bottom:0.5px solid #333}
+.help-p{font-size:12.5px;color:#bbb;line-height:1.65;margin-bottom:8px}
+.help-p strong{color:#e8e8e8}
+.help-ul{margin:0 0 10px 0;padding:0;list-style:none}
+.help-ul li{font-size:12.5px;color:#bbb;line-height:1.6;margin-bottom:7px;padding-left:18px;position:relative}
+.help-ul li:before{content:'▸';position:absolute;left:0;color:#4e9fe8}
+.help-ul li strong{color:#e8e8e8}
+.help-tip{background:#19251c;border:0.5px solid #2a4a30;border-radius:8px;padding:10px 12px;font-size:12px;color:#9ec8a8;margin:8px 0;line-height:1.55}
+.help-warn{background:#251c19;border:0.5px solid #4a3020;border-radius:8px;padding:10px 12px;font-size:12px;color:#d8b48a;margin:8px 0;line-height:1.55}
+body.light{background:#eef1f5;color:#1f2329}
+body.light .logo{color:#1a1a1a}
+body.light .card,body.light .income-section,body.light .daily-section,body.light .bars-section,body.light .chart-section,body.light .debts-section,body.light .goals-section,body.light .settings-section{background:#fff;border-color:#e3e6eb;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+body.light .income-card,body.light .debt-item,body.light .goal-card,body.light .daily-stat,body.light .debt-summary-chip,body.light .pt-card,body.light .settings-card{background:#f6f8fa;border-color:#e6e9ee}
+body.light .income-card.disabled,body.light .debt-item.disabled{background:#f0f0f0}
+body.light .card-value{color:#1f2329}
+body.light .card-label,body.light .section-note,body.light .income-tag,body.light .income-note,body.light .expense-cat,body.light .expense-desc,body.light .daily-log-cat,body.light .daily-stat-label,body.light .dsc-label,body.light .goal-stats,body.light .debt-row,body.light .pt-card-label,body.light .heatmap-title,body.light .bars-col-title,body.light .legend-item,body.light .income-total-label{color:#6a727c}
+body.light .card-sub,body.light .debt-pct-row,body.light .goal-remaining,body.light .pt-card-sub,body.light .empty-msg{color:#9aa0a8}
+body.light .panel-title,body.light .settings-title,body.light .modal-title,body.light .pt-title,body.light .day-popup-title,body.light .cal-year-label{color:#1f2329}
+body.light .help-h2{color:#2563a8;border-color:#e3e6eb}
+body.light .expense-name,body.light .income-name,body.light .debt-name,body.light .goal-name,body.light .daily-log-name,body.light .exp-total span:last-child,body.light .debt-row span:last-child{color:#1f2329}
+body.light .btn,body.light .btn-icon,body.light .btn-sm,body.light .year-select,body.light .month-nav button,body.light .date-nav button,body.light .month-label-btn,body.light .date-label-btn,body.light .cal-year-btn{background:#f0f2f5;border-color:#dce0e6;color:#1f2329}
+body.light .btn:hover,body.light .btn-icon:hover,body.light .btn-sm:hover,body.light .month-nav button:hover,body.light .date-nav button:hover,body.light .month-label-btn:hover{background:#e6e9ee}
+body.light .toggle-btn{background:#f0f2f5;border-color:#dce0e6;color:#888}
+body.light .toggle-btn.active{background:#e2e6ec;color:#1f2329;border-color:#cfd4db}
+body.light .divider{background:#dce0e6}
+body.light .expense-item,body.light .daily-log-row,body.light .income-total-row,body.light .exp-total,body.light .exp-panel-footer,body.light .debt-summary-row,body.light .heatmap-section{border-color:#eceff2}
+body.light .modal{background:#fff;border-color:#dce0e6}
+body.light .modal-field input,body.light .modal-field select,body.light .modal-field textarea,body.light .settings-input{background:#f6f8fa;border-color:#dce0e6;color:#1f2329}
+body.light .modal-field select option{background:#fff}
+body.light .modal-sub,body.light .modal-field label{color:#888}
+body.light .btn-cancel{background:#f0f2f5;border-color:#dce0e6;color:#555}
+body.light .cal-popup,body.light .day-popup,body.light #resetMenu{background:#fff;border-color:#dce0e6;box-shadow:0 8px 32px rgba(0,0,0,.12)}
+body.light .cal-month-btn{background:#f6f8fa;border-color:#e6e9ee;color:#555}
+body.light .cal-month-btn:hover{background:#eceff2;color:#1f2329}
+body.light .day-cell{color:#888}
+body.light .day-cell:hover{background:#eceff2;color:#1f2329}
+body.light .bar-track,body.light .debt-progress-track,body.light .goal-bar-track{background:#e9ecf0}
+body.light .pt-overlay{background:#eef1f5}
+body.light .pt-header,body.light .pt-table-wrap,body.light .pt-filters{background:#fff;border-color:#e3e6eb}
+body.light .pt-header{border-bottom-color:#e3e6eb}
+body.light .pt-table thead tr{background:#f6f8fa;border-color:#e3e6eb}
+body.light .pt-table th{color:#888}
+body.light .pt-table td{border-color:#eceff2}
+body.light .pt-table tr:hover td{background:#f6f8fa}
+body.light .pt-filter-btn{background:#f6f8fa;border-color:#e6e9ee;color:#888}
+body.light .pt-filter-select{background:#f6f8fa;border-color:#e6e9ee;color:#1f2329}
+body.light .settings-card-desc,body.light .settings-label{color:#888}
+body.light .file-input-label{border-color:#dce0e6}
+body.light .file-btn{background:#e9ecf0;color:#1f2329}
+body.light .file-btn:hover{background:#dfe3e9}
+body.light .file-name{color:#888}
+body.light .settings-action-btn{background:#f0f2f5;border-color:#dce0e6;color:#1f2329}
+body.light .settings-action-btn:hover{background:#e6e9ee}
+body.light #themeLabel{color:#555}
+body.light .help-intro,body.light .help-p,body.light .help-ul li{color:#444}
+body.light .help-p strong,body.light .help-ul li strong{color:#1a1a1a}
+body.light [style*="background:#1a1a1a"]{background:#f6f8fa!important}
+body.light [style*="background:#1e1e1e"]{background:#f6f8fa!important}
+body.light [style*="background:#242424"]{background:#fff!important}
+body.light [style*="background:#2e2e2e"]{background:#eceff2!important}
+body.light [style*="background:#2a2a2a"]{background:#eceff2!important}
+body.light [style*="background:#252525"]{background:#eceff2!important}
+body.light [style*="color:#e8e8e8"]{color:#1f2329!important}
+body.light [style*="color:#ccc"]{color:#444!important}
+body.light [style*="color:#aaa"]{color:#666!important}
 </style>
 </head><body>
 <div class="wrap" id="wrap">
@@ -246,10 +338,12 @@ body{background:#1a1a1a;color:#e8e8e8;font-family:sans-serif;font-size:14px;min-
       <div style="position:relative">
         <button class="btn-danger" onclick="toggleResetMenu(event)">🗑 Reset ▾</button>
         <div id="resetMenu" style="display:none;position:absolute;right:0;top:calc(100%+6px);background:#242424;border:0.5px solid #5a2a2a;border-radius:10px;overflow:hidden;z-index:300;min-width:190px;margin-top:6px">
-          <button onclick="confirmReset('page')" style="width:100%;background:none;border:none;color:#e8e8e8;padding:10px 14px;text-align:left;cursor:pointer;font-size:12px;border-bottom:0.5px solid #3a2a2a" onmouseover="this.style.background='#2e1a1a'" onmouseout="this.style.background='none'">🗓 Reset this month only</button>
-          <button onclick="confirmReset('all')" style="width:100%;background:none;border:none;color:#e05a3a;padding:10px 14px;text-align:left;cursor:pointer;font-size:12px" onmouseover="this.style.background='#2e1a1a'" onmouseout="this.style.background='none'">⚠️ Reset all data</button>
+          <button onclick="confirmReset('page')" style="width:100%;background:none;border:none;color:#e8e8e8;padding:10px 14px;text-align:left;cursor:pointer;font-size:12px;border-bottom:0.5px solid #3a2a2a">🗓 Reset this month only</button>
+          <button onclick="confirmReset('all')" style="width:100%;background:none;border:none;color:#e05a3a;padding:10px 14px;text-align:left;cursor:pointer;font-size:12px">⚠️ Reset all data</button>
         </div>
       </div>
+      <button class="btn" onclick="document.querySelector('.settings-section').scrollIntoView({behavior:'smooth',block:'start'})" style="background:#2e2e2e;border-color:#444;color:#bbb">⚙️ Settings</button>
+      <button class="btn" onclick="openHelp()" style="background:#2e2e2e;border-color:#444;color:#bbb">❓ Help</button>
       <button class="btn" onclick="openPaymentsTracker()" style="background:#9c6fe822;border-color:#9c6fe844;color:#9c6fe8">💳 Payment Tracker</button>
       <button class="btn" onclick="openMonthlyReport()" style="background:#3060b022;border-color:#3060b055;color:#4e9fe8">📄 Monthly Report</button>
       <div class="month-nav" style="position:relative">
@@ -378,15 +472,56 @@ body{background:#1a1a1a;color:#e8e8e8;font-family:sans-serif;font-size:14px;min-
 
   <div class="settings-section">
     <div class="settings-title">⚙️ Settings</div>
-    <div class="settings-row"><div class="settings-label">Monthly budget (₹)</div><input class="settings-input" type="number" id="budgetInput" value="60000" onchange="saveSettings();render()"></div>
-    <div class="settings-row"><div class="settings-label">Daily budget (₹)</div><input class="settings-input" type="number" id="dailyBudgetInput" value="500" onchange="saveSettings();renderDailySection()"></div>
-    <div style="font-size:11px;color:#555;margin-top:8px">💾 All data saved in browser IndexedDB.</div>
+    <div class="settings-cards">
+
+      <div class="settings-card">
+        <div class="settings-card-title">💵 Budget Limits</div>
+        <div class="settings-card-desc">Set your monthly and per-day spending targets. These drive the savings rate and over-budget warnings.</div>
+        <div class="settings-row"><div class="settings-label">Monthly budget (₹)</div><input class="settings-input" type="number" id="budgetInput" value="60000" onchange="saveSettings();render()"></div>
+        <div class="settings-row" style="margin-bottom:0"><div class="settings-label">Daily budget (₹)</div><input class="settings-input" type="number" id="dailyBudgetInput" value="500" onchange="saveSettings();renderDailySection()"></div>
+      </div>
+
+      <div class="settings-card">
+        <div class="settings-card-title">📥 Backup &amp; Export</div>
+        <div class="settings-card-desc">Download all your data as a JSON backup, or a spreadsheet (CSV) of every expense log.</div>
+        <div class="settings-btn-row">
+          <button class="settings-action-btn blue-action" onclick="exportData()">📄 Export Backup (JSON)</button>
+          <button class="settings-action-btn green-action" onclick="exportLogsCSV()">📊 Export Logs (CSV)</button>
+        </div>
+      </div>
+
+      <div class="settings-card">
+        <div class="settings-card-title">📤 Restore</div>
+        <div class="settings-card-desc">Import a previously exported JSON backup. This replaces current data.</div>
+        <label class="file-input-label">
+          <span class="file-btn">Choose File</span>
+          <span id="restoreFileName" class="file-name">No file chosen</span>
+          <input type="file" id="restoreInput" accept="application/json,.json" style="display:none" onchange="restoreBackup(this)">
+        </label>
+      </div>
+
+      <div class="settings-card">
+        <div class="settings-card-title">🎨 Appearance</div>
+        <div class="settings-card-desc">Switch between dark and light themes. Your choice is saved automatically.</div>
+        <div class="theme-toggle-row">
+          <button class="theme-switch" id="themeSwitch" onclick="toggleTheme()"><span class="theme-knob"></span></button>
+          <span id="themeLabel">Dark mode</span>
+        </div>
+      </div>
+
+      <div class="settings-card danger-card full">
+        <div class="settings-card-title" style="color:#e05a3a">⚠️ Danger Zone</div>
+        <div class="settings-card-desc">Reset wipes everything and restores the starter setup. This cannot be undone — export a backup first.</div>
+        <button class="settings-action-btn danger-action" onclick="confirmReset('all')">🗑 Reset All Data</button>
+      </div>
+
+    </div>
+    <div style="font-size:11px;color:#555;margin-top:14px">💾 All data is saved locally in your browser (IndexedDB). Nothing is uploaded.</div>
   </div>
 </div>
 <div id="modalContainer"></div>
 </div>
 
-<!-- Payments Tracker Overlay -->
 <div class="pt-overlay" id="ptOverlay" style="display:none">
   <div class="pt-header">
     <div class="pt-title">💳 Payments Tracker</div>
@@ -406,6 +541,7 @@ body{background:#1a1a1a;color:#e8e8e8;font-family:sans-serif;font-size:14px;min-
       <button class="pt-filter-btn" onclick="setPtFilter('overdue',this)">Overdue</button>
       <button class="pt-filter-btn" onclick="setPtFilter('week',this)">Due This Week</button>
       <button class="pt-filter-btn" onclick="setPtFilter('month',this)">Due This Month</button>
+      <button class="btn" style="margin-left:auto;background:#1db37e22;border-color:#1db37e44;color:#1db37e" onclick="openAddPayment()">＋ Add Payment</button>
     </div>
     <div class="pt-table-wrap">
       <table class="pt-table">
@@ -466,14 +602,15 @@ let chartMode='trend',chartRange='year',overviewChart=null;
 let nextExpId=1,nextGoalId=1,nextDebtId=1,nextIncId=1,nextDailyId=1,nextPayId=1;
 let dragSrcId=null,dragArr=null,calPickerYear=currentDate.getFullYear();
 let ptFilter='all';
+let pendingRestore=null;
 
 let incomeSources=[],monthlyData={},goals=[],debts=[],dailyData={},payments=[],dailyIncome={};
 
 const PANEL_DEFAULTS={
-  home:{icon:'🏠',label:'Home',badge:'Household',badgeClass:'badge-home'},
-  damsan:{icon:'🏢',label:'Business',badge:'Business',badgeClass:'badge-damsan'},
-  debt:{icon:'💳',label:'Debt',badge:'EMI/Loans',badgeClass:'badge-debt'},
-  health:{icon:'❤️',label:'Health',badge:'Medical',badgeClass:'badge-health'}
+  home:{icon:'🏠',label:'Home'},
+  damsan:{icon:'🏢',label:'Business'},
+  debt:{icon:'💳',label:'Debt'},
+  health:{icon:'❤️',label:'Health'}
 };
 let panelNames={home:'Home',damsan:'Business',debt:'Debt',health:'Health'};
 let panelOrder=['home','damsan','debt','health'];
@@ -549,7 +686,7 @@ function downloadPaymentReport(){
   const rows=sorted.map(p=>{const st=payStatus(p);const modeLabel=p.mode==='automatic'?'⚡ Auto':'🖐 Manual';const modeSt=p.mode==='automatic'?'color:#2563a8':'color:#666';return `<tr><td>${p.name}</td><td>${p.category}</td><td style="text-align:right;font-weight:600">₹${Math.round(p.amount).toLocaleString('en-IN')}</td><td>${fmtDate(p.dueDate)}</td><td>${p.paidDate?fmtDate(p.paidDate):'—'}</td><td style="font-size:11px;font-weight:500;${modeSt}">${modeLabel}</td><td><span style="background:${statusBg[st]};color:${statusColor[st]};padding:2px 10px;border-radius:5px;font-size:11px;font-weight:600">${statusLabel[st]||st}</span></td><td style="color:#666">${p.notes||'—'}</td></tr>`;}).join('');
   const byCat={};sorted.forEach(p=>{byCat[p.category]=(byCat[p.category]||0)+p.amount;});
   const catRows=Object.entries(byCat).sort((a,b)=>b[1]-a[1]).map(([cat,amt])=>`<tr><td>${cat}</td><td style="text-align:right;font-weight:600">₹${Math.round(amt).toLocaleString('en-IN')}</td></tr>`).join('');
-  const html=`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Payments Report — ${reportLabel}</title><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;color:#1a1a1a;background:#fff;padding:32px}h1{font-size:22px;font-weight:700;margin-bottom:2px}.subtitle{font-size:13px;color:#666;margin-bottom:24px}h2{font-size:14px;font-weight:600;margin:24px 0 10px;padding-bottom:6px;border-bottom:1.5px solid #e0e0e0}.summary-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:8px}.sc{background:#f5f5f5;border-radius:10px;padding:12px 14px}.sc-label{font-size:11px;color:#888;margin-bottom:4px}.sc-val{font-size:18px;font-weight:700}.green{color:#1a9e6a}.red{color:#c0392b}.amber{color:#b8750a}.blue{color:#2563a8}.purple{color:#6a3aab}table{width:100%;border-collapse:collapse;margin-bottom:4px}th{font-size:11px;color:#888;font-weight:500;text-align:left;padding:6px 10px;border-bottom:1px solid #e0e0e0;background:#fafafa}td{padding:7px 10px;border-bottom:0.5px solid #efefef;font-size:12px;vertical-align:middle}tr:last-child td{border-bottom:none}tr:hover td{background:#fafafa}.section-total{display:flex;justify-content:space-between;font-size:12px;font-weight:600;padding:7px 10px;background:#f5f5f5;border-radius:6px;margin-top:4px}.footer{margin-top:32px;padding-top:12px;border-top:1px solid #e0e0e0;font-size:11px;color:#aaa;text-align:center}@media print{body{padding:20px}button{display:none!important}}</style></head><body><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px"><div><h1>💳 Payments Report</h1><div class="subtitle">Generated on ${todayLabel}</div></div><button onclick="window.print()" style="background:#2563a8;color:#fff;border:none;padding:8px 18px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500">🖨 Print / Save PDF</button></div><h2>📊 Summary</h2><div class="summary-grid"><div class="sc"><div class="sc-label">📅 Upcoming</div><div class="sc-val blue">${totalUpcoming}</div></div><div class="sc"><div class="sc-label">⚠️ Overdue</div><div class="sc-val red">${totalOverdue}</div></div><div class="sc"><div class="sc-label">✅ Paid This Month</div><div class="sc-val green">${totalPaidThisMonth}</div></div><div class="sc"><div class="sc-label">💸 Outstanding</div><div class="sc-val amber">₹${Math.round(totalOutstanding).toLocaleString('en-IN')}</div></div><div class="sc"><div class="sc-label">✓ Total Paid</div><div class="sc-val green">₹${Math.round(totalPaidAmt).toLocaleString('en-IN')}</div></div></div><h2>💳 All Payments</h2><table><thead><tr><th>Payment Name</th><th>Category</th><th style="text-align:right">Amount</th><th>Due Date</th><th>Paid Date</th><th>Mode</th><th>Status</th><th>Notes</th></tr></thead><tbody>${rows||'<tr><td colspan="7" style="color:#888;font-style:italic;text-align:center;padding:20px">No payments found</td></tr>'}</tbody></table><div class="section-total"><span>Total Payments</span><span>${payments.length} record(s)</span></div><h2>📂 By Category</h2><table><thead><tr><th>Category</th><th style="text-align:right">Total Amount</th></tr></thead><tbody>${catRows||'<tr><td colspan="2" style="color:#888;font-style:italic">No data</td></tr>'}</tbody></table><div class="footer">Family Budget Manager &nbsp;·&nbsp; Payments Report &nbsp;·&nbsp; ${todayLabel}</div></body></html>`;
+  const html=`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Payments Report — ${reportLabel}</title><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;color:#1a1a1a;background:#fff;padding:32px}h1{font-size:22px;font-weight:700;margin-bottom:2px}.subtitle{font-size:13px;color:#666;margin-bottom:24px}h2{font-size:14px;font-weight:600;margin:24px 0 10px;padding-bottom:6px;border-bottom:1.5px solid #e0e0e0}.summary-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:8px}.sc{background:#f5f5f5;border-radius:10px;padding:12px 14px}.sc-label{font-size:11px;color:#888;margin-bottom:4px}.sc-val{font-size:18px;font-weight:700}.green{color:#1a9e6a}.red{color:#c0392b}.amber{color:#b8750a}.blue{color:#2563a8}table{width:100%;border-collapse:collapse;margin-bottom:4px}th{font-size:11px;color:#888;font-weight:500;text-align:left;padding:6px 10px;border-bottom:1px solid #e0e0e0;background:#fafafa}td{padding:7px 10px;border-bottom:0.5px solid #efefef;font-size:12px;vertical-align:middle}tr:last-child td{border-bottom:none}.section-total{display:flex;justify-content:space-between;font-size:12px;font-weight:600;padding:7px 10px;background:#f5f5f5;border-radius:6px;margin-top:4px}.footer{margin-top:32px;padding-top:12px;border-top:1px solid #e0e0e0;font-size:11px;color:#aaa;text-align:center}@media print{body{padding:20px}button{display:none!important}}</style></head><body><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px"><div><h1>💳 Payments Report</h1><div class="subtitle">Generated on ${todayLabel}</div></div><button onclick="window.print()" style="background:#2563a8;color:#fff;border:none;padding:8px 18px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500">🖨 Print / Save PDF</button></div><h2>📊 Summary</h2><div class="summary-grid"><div class="sc"><div class="sc-label">📅 Upcoming</div><div class="sc-val blue">${totalUpcoming}</div></div><div class="sc"><div class="sc-label">⚠️ Overdue</div><div class="sc-val red">${totalOverdue}</div></div><div class="sc"><div class="sc-label">✅ Paid This Month</div><div class="sc-val green">${totalPaidThisMonth}</div></div><div class="sc"><div class="sc-label">💸 Outstanding</div><div class="sc-val amber">₹${Math.round(totalOutstanding).toLocaleString('en-IN')}</div></div><div class="sc"><div class="sc-label">✓ Total Paid</div><div class="sc-val green">₹${Math.round(totalPaidAmt).toLocaleString('en-IN')}</div></div></div><h2>💳 All Payments</h2><table><thead><tr><th>Payment Name</th><th>Category</th><th style="text-align:right">Amount</th><th>Due Date</th><th>Paid Date</th><th>Mode</th><th>Status</th><th>Notes</th></tr></thead><tbody>${rows||'<tr><td colspan="8" style="color:#888;font-style:italic;text-align:center;padding:20px">No payments found</td></tr>'}</tbody></table><div class="section-total"><span>Total Payments</span><span>${payments.length} record(s)</span></div><h2>📂 By Category</h2><table><thead><tr><th>Category</th><th style="text-align:right">Total Amount</th></tr></thead><tbody>${catRows||'<tr><td colspan="2" style="color:#888;font-style:italic">No data</td></tr>'}</tbody></table><div class="footer">Family Budget Manager &nbsp;·&nbsp; Payments Report &nbsp;·&nbsp; ${todayLabel}</div></body></html>`;
   const win=window.open('','_blank','width=960,height=780');win.document.write(html);win.document.close();
 }
 
@@ -629,6 +766,7 @@ async function loadFromDB(){
   if(ctr){nextExpId=ctr.nextExpId||1;nextGoalId=ctr.nextGoalId||1;nextDebtId=ctr.nextDebtId||1;nextIncId=ctr.nextIncId||1;nextDailyId=ctr.nextDailyId||1;nextPayId=ctr.nextPayId||1;}
   const po=await dbGet('panelOrder');if(po&&Array.isArray(po))panelOrder=po;
   if(sett){if(sett.budget)document.getElementById('budgetInput').value=sett.budget;if(sett.dailyBudget)document.getElementById('dailyBudgetInput').value=sett.dailyBudget;}
+  const savedTheme=await dbGet('theme');applyTheme(savedTheme||'dark');
   render();setRange('year');
 }
 
@@ -636,7 +774,7 @@ function toggleResetMenu(e){e.stopPropagation();const m=document.getElementById(
 document.addEventListener('click',()=>document.getElementById('resetMenu').style.display='none');
 function confirmReset(type){
   document.getElementById('resetMenu').style.display='none';const isPage=type==='page';
-  openModal(`<div class="modal"><div class="modal-title" style="color:#e05a3a">${isPage?'🗓 Reset this month?':'⚠️ Reset all data?'}</div><p style="font-size:13px;color:#aaa;margin-bottom:16px;line-height:1.6">${isPage?`Clear all fixed expenses, daily entries &amp; income overrides for <strong>${currentDate.toLocaleString('en-IN',{month:'long',year:'numeric'})}</strong>.`:'Permanently delete <strong>all</strong> budget data.'}</p><div class="modal-actions"><button class="btn-cancel" onclick="closeModal()">Cancel</button><button class="btn-primary" style="background:#8b1a1a" onclick="${isPage?'resetPage()':'resetAll()'}">Yes, reset</button></div></div>`);
+  openModal(`<div class="modal"><div class="modal-title" style="color:#e05a3a">${isPage?'🗓 Reset this month?':'⚠️ Reset all data?'}</div><p style="font-size:13px;color:#aaa;margin-bottom:16px;line-height:1.6">${isPage?`Clear all fixed expenses, daily entries &amp; income overrides for <strong>${currentDate.toLocaleString('en-IN',{month:'long',year:'numeric'})}</strong>.`:'Permanently delete <strong>all</strong> budget data. Consider exporting a backup first.'}</p><div class="modal-actions"><button class="btn-cancel" onclick="closeModal()">Cancel</button><button class="btn-primary" style="background:#8b1a1a" onclick="${isPage?'resetPage()':'resetAll()'}">Yes, reset</button></div></div>`);
 }
 async function resetPage(){const k=mkKey(currentDate);monthlyData[k]=blankMonth();const yr=currentDate.getFullYear(),mo=currentDate.getMonth(),days=new Date(yr,mo+1,0).getDate();for(let i=1;i<=days;i++){const dk=mkDayKey(new Date(yr,mo,i));delete dailyData[dk];for(const sid in dailyIncome)delete dailyIncome[sid][dk];}await saveAll();closeModal();render();showToast('🗓 Month cleared');}
 async function resetAll(){await Promise.all(['incomeSources','monthlyData','goals','debts','dailyData','counters','settings','payments','dailyIncome'].map(k=>dbDel(k)));location.reload();}
@@ -846,6 +984,7 @@ function setChartMode(m){chartMode=m;document.getElementById('trendBtn').classNa
 function setRange(r){chartRange=r;document.getElementById('range6Btn').className='toggle-btn'+(r==='6m'?' active':'');document.getElementById('rangeYrBtn').className='toggle-btn'+(r==='year'?' active':'');document.getElementById('yearSelect').style.display=r==='year'?'inline-block':'none';renderChart();}
 function renderChart(){
   populateYearSelect();const legendEl=document.getElementById('chartLegend');let labels=[],months=[];
+  const isLight=document.body.classList.contains('light');const gridC=isLight?'#e6e9ee':'#2a2a2a';const axisC=isLight?'#d0d4da':'#333';const tickC=isLight?'#888':'#666';
   if(chartRange==='year'){const yr=parseInt(document.getElementById('yearSelect').value)||currentDate.getFullYear();labels=MONTH_NAMES;months=Array.from({length:12},(_,i)=>new Date(yr,i,1));}
   else{for(let i=5;i>=0;i--)months.push(new Date(currentDate.getFullYear(),currentDate.getMonth()-i,1));labels=months.map(d=>MONTH_NAMES[d.getMonth()]);}
   let datasets=[];const homeName=panelNames.home||'Home';const damsanName=panelNames.damsan||'Business';const debtName=panelNames.debt||'Debt';const healthName=panelNames.health||'Health';
@@ -859,7 +998,7 @@ function renderChart(){
     legendEl.innerHTML=[[`#4e9fe8`,homeName],[`#f07030`,damsanName],[`#c45ab3`,debtName],['#e84040',healthName],['#e8a020','Daily']].map(([c,l])=>`<span class="legend-item"><span class="legend-dot" style="background:${c}"></span>${l}</span>`).join('');
   }
   if(overviewChart)overviewChart.destroy();
-  overviewChart=new Chart(document.getElementById('overviewChart'),{type:'bar',data:{labels,datasets},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.dataset.label+': ₹'+Math.round(c.raw).toLocaleString('en-IN')}}},scales:{x:{ticks:{color:'#666',font:{size:11},autoSkip:false,maxRotation:0},grid:{color:'#2a2a2a'},border:{color:'#333'}},y:{ticks:{color:'#666',font:{size:11},callback:v=>v>=1000?'₹'+(v/1000)+'k':'₹'+v},grid:{color:'#2a2a2a'},border:{color:'#333'}}}}});
+  overviewChart=new Chart(document.getElementById('overviewChart'),{type:'bar',data:{labels,datasets},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.dataset.label+': ₹'+Math.round(c.raw).toLocaleString('en-IN')}}},scales:{x:{ticks:{color:tickC,font:{size:11},autoSkip:false,maxRotation:0},grid:{color:gridC},border:{color:axisC}},y:{ticks:{color:tickC,font:{size:11},callback:v=>v>=1000?'₹'+(v/1000)+'k':'₹'+v},grid:{color:gridC},border:{color:axisC}}}}});
 }
 
 function renderDebts(){
@@ -913,21 +1052,140 @@ function exportData(){
   a.href=url;a.download=`family-budget-${stamp}.json`;a.click();URL.revokeObjectURL(url);showToast('⬇️ Exported');
 }
 
-function openMonthlyReport(){
-  const curKey=mkKey(currentDate);const d=getCur();const monthLabel=currentDate.toLocaleString('en-IN',{month:'long',year:'numeric'});
-  const income=totalIncomeForKey(curKey);const homeTotal=activeSum(d.home,'home',curKey);const damsanTotal=activeSum(d.damsan,'damsan',curKey);const debtExpTotal=activeSum(d.debtExp,'debt',curKey);const healthTotal=activeSum(d.health||[],'health',curKey);const fixedTotal=homeTotal+damsanTotal+debtExpTotal+healthTotal;
-  const yr=currentDate.getFullYear(),mo=currentDate.getMonth();const dailyTotal=getMonthDailyTotal(yr,mo);const grandTotal=fixedTotal+dailyTotal;const savings=income-grandTotal;const savPct=income>0?Math.round(savings/income*100):0;
-  const days=new Date(yr,mo+1,0).getDate();const dailyByCat={};let dailyEntryCount=0;
-  for(let i=1;i<=days;i++){getDayEntries(new Date(yr,mo,i)).forEach(e=>{dailyByCat[e.cat]=(dailyByCat[e.cat]||0)+e.amt;dailyEntryCount++;});}
-  const dailyCatRows=Object.entries(dailyByCat).sort((a,b)=>b[1]-a[1]).map(([cat,amt])=>{const[,ico]=DAILY_CATS[cat]||['#888','📌'];return `<tr><td>${ico} ${cat}</td><td style="text-align:right;font-weight:500">${fmt(amt)}</td><td style="text-align:right;color:#888">${dailyTotal>0?Math.round(amt/dailyTotal*100):0}%</td></tr>`;}).join('');
-  function fixedRows(arr,cats){if(!arr||!arr.length)return '<tr><td colspan="2" style="color:#888;font-style:italic">No entries</td></tr>';return arr.map(e=>{const[,ico]=cats[e.cat]||['#888','📌'];return `<tr><td>${ico} ${e.name} <span style="font-size:10px;color:#888">(${e.cat})</span></td><td style="text-align:right;font-weight:500">${fmt(e.amt)}</td></tr>`;}).join('');}
-  const ad=activeDebts();const totalEmi=ad.reduce((s,x)=>s+x.emi,0);const totalOuts=ad.reduce((s,x)=>s+x.outstanding,0);const emiRatio=income>0?Math.round(totalEmi/income*100):0;
-  const debtRows=ad.length?ad.map(x=>`<tr><td>${x.name}</td><td style="text-align:right">${fmt(x.outstanding)}</td><td style="text-align:right;color:#b8750a">${fmt(x.emi)}/mo</td></tr>`).join(''):'<tr><td colspan="3" style="color:#888;font-style:italic">No active debts</td></tr>';
-  const goalRows=goals.length?goals.map(g=>{const pct=Math.min(100,Math.round(g.saved/g.target*100));return `<tr><td>${g.name}</td><td style="text-align:right">${fmt(g.saved)} / ${fmt(g.target)}</td><td style="text-align:right;color:#2563a8">${pct}%</td></tr>`;}).join(''):'<tr><td colspan="3" style="color:#888;font-style:italic">No goals set</td></tr>';
-  const homeName=panelNames.home||'Home';const damsanName=panelNames.damsan||'Business';const debtName=panelNames.debt||'Debt';const healthName=panelNames.health||'Health';
-  const win=window.open('','_blank','width=900,height=750');
-  win.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Budget Report — ${monthLabel}</title><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;color:#1a1a1a;background:#fff;padding:32px}h1{font-size:22px;font-weight:700;margin-bottom:2px}.subtitle{font-size:13px;color:#666;margin-bottom:24px}h2{font-size:14px;font-weight:600;margin:24px 0 10px;padding-bottom:6px;border-bottom:1.5px solid #e0e0e0}.summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:8px}.summary-card{background:#f5f5f5;border-radius:10px;padding:12px 14px}.sc-label{font-size:11px;color:#888;margin-bottom:4px}.sc-val{font-size:18px;font-weight:700}.green{color:#1a9e6a}.red{color:#c0392b}.amber{color:#b8750a}.blue{color:#2563a8}table{width:100%;border-collapse:collapse;margin-bottom:4px}th{font-size:11px;color:#888;font-weight:500;text-align:left;padding:5px 8px;border-bottom:1px solid #e0e0e0}td{padding:6px 8px;border-bottom:0.5px solid #efefef;font-size:12px}tr:last-child td{border-bottom:none}.section-total{display:flex;justify-content:space-between;font-size:12px;font-weight:600;padding:7px 8px;background:#f5f5f5;border-radius:6px;margin-top:4px}.footer{margin-top:32px;padding-top:12px;border-top:1px solid #e0e0e0;font-size:11px;color:#aaa;text-align:center}.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:5px;font-weight:500;margin-left:6px}.badge-warn{background:#fff3cd;color:#856404}.badge-ok{background:#d1fae5;color:#065f46}@media print{body{padding:20px}button{display:none!important}}</style></head><body><div style="display:flex;justify-content:space-between;align-items:flex-start"><div><h1>🏠 Family Budget Report</h1><div class="subtitle">${monthLabel} · Generated ${new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})}</div></div><button onclick="window.print()" style="background:#2563a8;color:#fff;border:none;padding:8px 18px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500">🖨 Print / Save PDF</button></div><h2>💰 Income Summary</h2><table><thead><tr><th>Source</th><th>Type</th><th style="text-align:right">Amount</th></tr></thead><tbody>${incomeSources.length?incomeSources.map(s=>{const disabled=isIncomeDisabled(s.id,curKey);const amt=getIncomeAmt(s.id,curKey);const isDailySrc=s.mode==='daily';return `<tr${disabled?' style="opacity:.5"':''}><td>${s.name}${isDailySrc?' <span style="font-size:10px;color:#b8750a">(daily)</span>':''}${disabled?' <span style="color:#c0392b;font-size:10px">(disabled)</span>':''}</td><td style="color:#666">${s.type}</td><td style="text-align:right;font-weight:500;color:${disabled?'#aaa':'#1a9e6a'}">${fmt(disabled?0:amt)}</td></tr>`;}).join(''):'<tr><td colspan="3" style="color:#888;font-style:italic">No income sources</td></tr>'}</tbody></table><div class="section-total"><span>Total Income</span><span class="green">${fmt(income)}</span></div><h2>📤 Fixed Expenses</h2><table><thead><tr><th>Item</th><th style="text-align:right">Amount</th></tr></thead><tbody><tr><td colspan="2" style="font-weight:600;color:#2563a8;padding-top:10px">🏠 ${homeName}</td></tr>${fixedRows(d.home,HOME_CATS)}<tr><td colspan="2" style="font-weight:600;color:#d4580a;padding-top:10px">🏢 ${damsanName}</td></tr>${fixedRows(d.damsan,DAMSAN_CATS)}<tr><td colspan="2" style="font-weight:600;color:#8b3a8b;padding-top:10px">💳 ${debtName}</td></tr>${fixedRows(d.debtExp,DEBT_CATS)}<tr><td colspan="2" style="font-weight:600;color:#c0392b;padding-top:10px">❤️ ${healthName}</td></tr>${fixedRows(d.health||[],HEALTH_CATS)}</tbody></table><div class="section-total"><span>Total Fixed</span><span class="red">${fmt(fixedTotal)}</span></div><h2>🛒 Daily Expenses</h2><table><thead><tr><th>Category</th><th style="text-align:right">Amount</th><th style="text-align:right">Share</th></tr></thead><tbody>${dailyCatRows||'<tr><td colspan="3" style="color:#888;font-style:italic">No daily entries</td></tr>'}</tbody></table><div class="section-total"><span>Total Daily (${dailyEntryCount} entries)</span><span style="color:#b8750a">${fmt(dailyTotal)}</span></div><h2>🔴 Debts &amp; EMI</h2><table><thead><tr><th>Loan</th><th style="text-align:right">Outstanding</th><th style="text-align:right">EMI/month</th></tr></thead><tbody>${debtRows}</tbody></table>${ad.length?`<div class="section-total"><span>Combined EMI <span class="badge ${emiRatio>40?'badge-warn':'badge-ok'}">${emiRatio}% of income</span></span><span style="color:#b8750a">${fmt(totalEmi)}/mo</span></div><div class="section-total" style="margin-top:6px"><span>Total Outstanding</span><span class="red">${fmt(totalOuts)}</span></div>`:''}<h2>🎯 Savings Goals</h2><table><thead><tr><th>Goal</th><th style="text-align:right">Saved / Target</th><th style="text-align:right">Progress</th></tr></thead><tbody>${goalRows}</tbody></table><h2>📊 Month Summary</h2><div class="summary-grid"><div class="summary-card"><div class="sc-label">💰 Total Income</div><div class="sc-val green">${fmt(income)}</div></div><div class="summary-card"><div class="sc-label">📤 Total Expenses</div><div class="sc-val red">${fmt(grandTotal)}</div></div><div class="summary-card"><div class="sc-label">🐷 Net Savings</div><div class="sc-val ${savings>=0?'green':'red'}">${fmt(savings)}</div></div><div class="summary-card"><div class="sc-label">📈 Savings Rate</div><div class="sc-val ${savPct>=20?'green':savPct>=10?'amber':'red'}">${savPct}%</div></div></div><div class="footer">Family Budget Manager · ${monthLabel} Report</div></body></html>`);
-  win.document.close();
+function csvCell(v){const s=String(v==null?'':v);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
+function exportLogsCSV(){
+  const rows=[['Date','Type','Section','Category','Item','Amount (INR)','Note / Status']];
+  Object.keys(monthlyData).forEach(key=>{
+    const parts=key.split('-').map(Number);const yr=parts[0],mo=parts[1];if(isNaN(yr)||isNaN(mo))return;
+    const monthLabel=new Date(yr,mo,1).toLocaleString('en-IN',{month:'short',year:'numeric'});
+    const md=monthlyData[key];
+    [['home','home'],['damsan','damsan'],['debtExp','debt'],['health','health']].forEach(([arrKey,panelKey])=>{
+      (md[arrKey]||[]).forEach(e=>{rows.push([monthLabel,'Fixed',panelNames[panelKey]||panelKey,e.cat,e.name,e.amt,e.desc||'']);});
+    });
+  });
+  Object.keys(dailyData).forEach(dayKey=>{
+    const p=dayKey.split('-').map(Number);if(p.length<3)return;
+    const dateLabel=new Date(p[0],p[1]-1,p[2]).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+    (dailyData[dayKey]||[]).forEach(e=>{rows.push([dateLabel,'Daily','Daily',e.cat,e.name,e.amt,e.note||'']);});
+  });
+  payments.forEach(p=>{rows.push([fmtDate(p.dueDate),'Payment',p.category,p.category,p.name,p.amount,(payStatus(p)||'')+(p.notes?' · '+p.notes:'')]);});
+  const csv=rows.map(r=>r.map(csvCell).join(',')).join('\n');
+  const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'});const url=URL.createObjectURL(blob);const a=document.createElement('a');const d=new Date();
+  const stamp=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  a.href=url;a.download=`budget-logs-${stamp}.csv`;a.click();URL.revokeObjectURL(url);showToast('📊 CSV exported');
+}
+
+function restoreBackup(input){
+  const file=input.files&&input.files[0];if(!file)return;
+  document.getElementById('restoreFileName').textContent=file.name;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    let data;
+    try{data=JSON.parse(e.target.result);}catch(err){showToast('❌ Invalid JSON file');resetRestoreInput();return;}
+    if(!data||typeof data!=='object'){showToast('❌ Not a valid backup');resetRestoreInput();return;}
+    pendingRestore=data;
+    openModal(`<div class="modal"><div class="modal-title" style="color:#e8a020">📤 Restore backup?</div><p style="font-size:13px;color:#aaa;margin-bottom:16px;line-height:1.6">This will <strong>replace all current data</strong> with the contents of <strong>${file.name}</strong>. This cannot be undone.</p><div class="modal-actions"><button class="btn-cancel" onclick="cancelRestore()">Cancel</button><button class="btn-primary" onclick="applyRestore()">Yes, restore</button></div></div>`);
+  };
+  reader.readAsText(file);
+}
+function resetRestoreInput(){const i=document.getElementById('restoreInput');if(i)i.value='';document.getElementById('restoreFileName').textContent='No file chosen';}
+function cancelRestore(){pendingRestore=null;closeModal();resetRestoreInput();}
+async function applyRestore(){
+  const data=pendingRestore;if(!data){closeModal();return;}
+  incomeSources=Array.isArray(data.incomeSources)?data.incomeSources:[];
+  monthlyData=data.monthlyData&&typeof data.monthlyData==='object'?data.monthlyData:{};
+  goals=Array.isArray(data.goals)?data.goals:[];
+  debts=Array.isArray(data.debts)?data.debts:[];
+  dailyData=data.dailyData&&typeof data.dailyData==='object'?data.dailyData:{};
+  dailyIncome=data.dailyIncome&&typeof data.dailyIncome==='object'?data.dailyIncome:{};
+  payments=Array.isArray(data.payments)?data.payments:[];
+  if(data.panelNames)panelNames={...PANEL_DEFAULTS_NAMES(),...data.panelNames};
+  if(Array.isArray(data.panelOrder))panelOrder=data.panelOrder;
+  if(data.counters){nextExpId=data.counters.nextExpId||1;nextGoalId=data.counters.nextGoalId||1;nextDebtId=data.counters.nextDebtId||1;nextIncId=data.counters.nextIncId||1;nextDailyId=data.counters.nextDailyId||1;nextPayId=data.counters.nextPayId||1;}
+  if(data.settings){if(data.settings.budget)document.getElementById('budgetInput').value=data.settings.budget;if(data.settings.dailyBudget)document.getElementById('dailyBudgetInput').value=data.settings.dailyBudget;}
+  pendingRestore=null;closeModal();
+  await saveAll();resetRestoreInput();render();showToast('✅ Backup restored');
+}
+function PANEL_DEFAULTS_NAMES(){return{home:'Home',damsan:'Business',debt:'Debt',health:'Health'};}
+
+function applyTheme(theme){
+  const sw=document.getElementById('themeSwitch');const lbl=document.getElementById('themeLabel');
+  if(theme==='light'){document.body.classList.add('light');if(sw)sw.classList.remove('on');if(lbl)lbl.textContent='Light mode';}
+  else{document.body.classList.remove('light');if(sw)sw.classList.add('on');if(lbl)lbl.textContent='Dark mode';}
+  if(overviewChart)renderChart();
+}
+async function toggleTheme(){
+  const next=document.body.classList.contains('light')?'dark':'light';
+  applyTheme(next);
+  try{await dbSet('theme',next);}catch(e){}
+}
+
+function openHelp(){
+  const html=`<div class="modal help-modal"><div class="modal-title">❓ User Guide</div><div class="modal-sub">Everything you can do in the Family Budget Manager</div>
+  <p class="help-intro">This is a self-contained budgeting app. All data lives in your browser only — nothing is sent anywhere. Use the month arrows at the top right to move between months; every section below works per-month.</p>
+
+  <div class="help-h2">📅 Navigating months</div>
+  <p class="help-p">Use the <strong>← / →</strong> arrows in the header to step back and forward a month. Click the month label (e.g. "Jun 2026") to jump to any month/year. Income, fixed expenses, and daily logs are all stored separately for each month.</p>
+
+  <div class="help-h2">💰 Income Sources</div>
+  <ul class="help-ul">
+    <li><strong>Add Source</strong> — create a salary, business, rental, etc. Choose <strong>Monthly</strong> (one fixed amount) or <strong>Daily</strong> (enter what comes in each day, e.g. shop takings).</li>
+    <li><strong>Set amount for this month</strong> — override the default for specific months without changing the base value. The card shows a 📌 when an override is active.</li>
+    <li><strong>👁 / 🙈</strong> — disable a source for the current month only (useful for one-off gaps) without deleting it.</li>
+    <li><strong>📅 Enter daily income</strong> — for daily-mode sources, fill in a day-by-day grid; the monthly total adds up automatically.</li>
+  </ul>
+
+  <div class="help-h2">📋 Fixed Expenses</div>
+  <p class="help-p">Four panels — <strong>Home, Business, Debt, Health</strong> — for recurring monthly costs. You can rename any panel (✏️) or drag the ⠿ handle to reorder them.</p>
+  <ul class="help-ul">
+    <li><strong>＋</strong> on a panel adds an item with a name, amount, category and optional description.</li>
+    <li><strong>📥</strong> on an item copies it into the Payment Tracker as an unpaid bill due at month-end.</li>
+    <li><strong>👁 Enabled / 🙈 Disabled</strong> at the bottom of a panel turns the whole section on/off for the month (its total drops to ₹0 but items stay).</li>
+    <li><strong>📋 Copy to [next month]</strong> rolls the panel's items forward so you don't re-enter recurring bills.</li>
+    <li>Drag the ⠿ on an item to reorder within a panel.</li>
+  </ul>
+
+  <div class="help-h2">🛒 Daily Expenses</div>
+  <ul class="help-ul">
+    <li>Use the date arrows or click the date to pick a day, then <strong>＋ Add Entry</strong> to log a spend.</li>
+    <li>The stat row shows month total, daily average, your daily budget, and a projected month-end figure (green = within budget, red = over).</li>
+    <li>The <strong>heatmap</strong> colours each day by spend — green within budget, red over. Click any cell to jump to that day.</li>
+  </ul>
+
+  <div class="help-h2">💳 Payment Tracker</div>
+  <p class="help-p">Open it from the header to manage dated bills separately from your fixed-expense plan.</p>
+  <ul class="help-ul">
+    <li>Statuses are automatic: <strong>Unpaid, Due Soon</strong> (within 7 days), <strong>Overdue</strong> (past due), <strong>Paid</strong>, and <strong>Paid Late</strong> (paid after the due date).</li>
+    <li>Filter by status or due window, mark items <strong>✓ Pay</strong>, set a <strong>Manual</strong> or <strong>Automatic</strong> mode, and <strong>📄 Download Report</strong> for a printable summary.</li>
+  </ul>
+
+  <div class="help-h2">🔴 Debts &amp; Loans</div>
+  <ul class="help-ul">
+    <li>Track principal, outstanding balance, EMI and interest rate per loan. The progress bar shows how much is repaid.</li>
+    <li>The summary chips show combined EMI and your <strong>EMI-to-income ratio</strong>. A warning banner appears if that ratio passes 40%, or for high-interest / jewel loans.</li>
+    <li><strong>👁 / 🙈</strong> excludes a loan from the totals without deleting it.</li>
+  </ul>
+
+  <div class="help-h2">🎯 Savings Goals &amp; 📊 Charts</div>
+  <p class="help-p">Add goals with a target and amount saved to see progress. The <strong>Monthly overview</strong> chart toggles between an income/expense/savings <strong>Trend</strong> and a <strong>By section</strong> breakdown, over the last 6 months or a full year.</p>
+
+  <div class="help-h2">📄 Monthly Report</div>
+  <p class="help-p">Generates a clean, printable summary of the current month — income, every fixed expense, daily totals, debts and goals. Use your browser's print dialog to save it as a PDF.</p>
+
+  <div class="help-h2">⚙️ Settings</div>
+  <ul class="help-ul">
+    <li><strong>Budget Limits</strong> — set monthly and daily targets that drive the savings rate and over-budget colours.</li>
+    <li><strong>Export Backup (JSON)</strong> — saves a complete copy of all data. Keep these as your safety net.</li>
+    <li><strong>Export Logs (CSV)</strong> — a spreadsheet of every fixed, daily and payment entry, openable in Excel.</li>
+    <li><strong>Restore</strong> — pick a JSON backup to replace current data (you'll be asked to confirm).</li>
+    <li><strong>Appearance</strong> — switch between dark and light themes; the choice is remembered.</li>
+    <li><strong>Reset All Data</strong> — wipes everything. Always export a backup first.</li>
+  </ul>
+  <div class="help-warn">⚠️ Because data is stored only in this browser, clearing site data or switching device/browser will lose it. Export a JSON backup regularly.</div>
+  <div class="help-tip">💡 Tip: Set up your income and fixed expenses once, then each new month use "Copy to next month" on each panel to carry recurring items forward.</div>
+
+  <div class="modal-actions"><button class="btn-primary" onclick="closeModal()">Got it</button></div></div>`;
+  openModal(html);
 }
 
 loadFromDB();
